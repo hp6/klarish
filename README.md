@@ -68,6 +68,21 @@ The opening of H. G. Wells's *The War of the Worlds* (1898, public domain). The 
 
 > *No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own […] Yet across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us. And early in the twentieth century came the great disillusionment.*
 
+## Language choices
+
+Klarish tries to be learnable in an afternoon by anyone who knows some English. Each choice below serves that goal. The [spec](skills/klarish/references/spec.md) has the full rules.
+
+- **English vocabulary, respelled by sound.** Words stay recognizable (*wota*, *haus*, *frend*), and a fixed respelling rule turns any English word into Klarish, so the vocabulary has no limit.
+- **Plain Latin letters, no accents.** Everything can be typed on any keyboard. *c, j, q, x* are dropped as redundant, and **sh** is the one digraph.
+- **Sounds most people can say.** *th* becomes **t/d**, English *r* becomes a tapped **r**, *ch* becomes **tsh**, *j* becomes **dz**. Five pure vowels (*a e i o u*) with no length distinction.
+- **Every vowel is its own syllable.** *dei* is de-i, so spelling and syllables always line up.
+- **Consonant clusters stay.** Breaking up *strong* or *drink* would make words harder to recognize.
+- **Stress is always on the first syllable of the root.** It never has to be learned word by word.
+- **One form, one meaning.** No homophones: when two English words would collide, the newer one adds **-e** (*it* "it" / *ite* "eat", *bai* "by" / *baie* "buy"). Clarity wins over looking like English.
+- **Words never change shape for grammar.** Small marker words do the work: **did** (past), **wil** (future), **no** (not), **ke** (question), **su** (possession). They go into a verb group with a fixed slot order.
+- **Regular endings only.** One plural (**-es**), one participle (**-ed**), and a small set of word-building affixes that always mean the same thing.
+- **Numbers build themselves.** *tu-ten-wan* = 21, *han-tu-ten-tri* = 123, and **-im** makes ordinals.
+
 This repository is an **Agent Skill**. AI agents (OpenClaw, Claude, Codex and other tools that support the open [Agent Skills](https://agentskills.io) format) can use it to translate to and from Klarish, write in it, check it, and teach it.
 
 ## What's inside
