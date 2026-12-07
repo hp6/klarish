@@ -17,30 +17,14 @@ Each sentence has a recording made with Kokoro TTS (voice `am_michael`) from the
 
 | Klarish | English | What it shows | Listen |
 |---------|---------|---------------|--------|
-| Mi hav a kat. | I have a cat. | Basic word order, article **a** | 
-https://github.com/user-attachments/assets/f73bcacd-3596-4ebe-8584-6c0aad618ab6
- |
-| Wan dei, shi did go hom. | One day, she went home. | Past tense with **did**; *ei* = two syllables | 
-https://github.com/user-attachments/assets/f1897013-a793-43a4-8f67-fb463801e45b
- |
-| Da tshaildes bi pleiing. | The children are playing. | Regular plural **-es**; **bi** + -ing; *ch* → **tsh** | 
-https://github.com/user-attachments/assets/d755519a-1fd3-4f81-a234-df5e71cbc9d8
- |
-| Mi did no kan faind mi su kies. | I couldn't find my keys. | Verb group order: tense, **no**, modal; possessive **su** | 
-https://github.com/user-attachments/assets/abdddce0-d8ed-4222-8dae-e589f3867d25
- |
-| Ke yu wil kam to da park? | Will you come to the park? | Yes/no question with **ke**; tapped **r** | 
-https://github.com/user-attachments/assets/14b5d484-7001-4c22-ac67-909a2f8ecc4c
- |
-| Hi bi veri unhapi. | He is very unhappy. | Prefix **un-**; stress stays on the root | 
-https://github.com/user-attachments/assets/d809879b-7648-4d04-8010-04728b9c0e14
- |
-| Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | 
-https://github.com/user-attachments/assets/783fe1a4-54b7-4681-82e1-e96eb05f9362
- |
-| Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | 
-https://github.com/user-attachments/assets/a328373c-1511-4f09-8abf-3e4d26fbc292
- |
+| Mi hav a kat. | I have a cat. | Basic word order, article **a** | [▶](samples/am_michael/01-kat.wav) |
+| Wan dei, shi did go hom. | One day, she went home. | Past tense with **did**; *ei* = two syllables | [▶](samples/am_michael/02-hom.wav) |
+| Da tshaildes bi pleiing. | The children are playing. | Regular plural **-es**; **bi** + -ing; *ch* → **tsh** | [▶](samples/am_michael/03-tshaildes.wav) |
+| Mi did no kan faind mi su kies. | I couldn't find my keys. | Verb group order: tense, **no**, modal; possessive **su** | [▶](samples/am_michael/04-kies.wav) |
+| Ke yu wil kam to da park? | Will you come to the park? | Yes/no question with **ke**; tapped **r** | [▶](samples/am_michael/05-park.wav) |
+| Hi bi veri unhapi. | He is very unhappy. | Prefix **un-**; stress stays on the root | [▶](samples/am_michael/06-unhapi.wav) |
+| Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | [▶](samples/am_michael/07-dzob.wav) |
+| Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | [▶](samples/am_michael/08-kates.wav) |
 
 #### Listen
 
