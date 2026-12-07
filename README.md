@@ -1,9 +1,7 @@
 # Klarish — A Clear Language
 
 **Klarish** is a constructed language built from English. It keeps English vocabulary but removes every irregularity:
-- one letter per sound, with one exception: **sh** is two letters for the single sound /ʃ/ (*shi*, *fish*). It counts as one letter of the alphabet. Where an *s* and an *h* meet across word parts, a hyphen keeps them apart: *mis-hap*
-  - combinations like **tsh**, **dz**, **ks**, **kw** and **ng** look like digraphs but aren't: every letter keeps its own sound (*tsh* = t + sh, English *ch*; *ng* = n + g, both said)
-  - vowel pairs are never merged: *ai, ei, au, oi* are two vowels in two syllables (*dei* = de-i)
+- one letter per sound (only exception: **sh** = /ʃ/)
 - no irregular verbs or plurals
 - no homophones
 - stress always on the first syllable of the root
