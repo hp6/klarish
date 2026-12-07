@@ -26,6 +26,40 @@ Each sentence has a recording made with Kokoro TTS (voice `am_michael`) from the
 | Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | [▶](samples/am_michael/07-dzob.wav) |
 | Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | [▶](samples/am_michael/08-kates.wav) |
 
+#### Listen
+
+**Mi hav a kat.**
+
+<!-- VIDEO 01-kat.mp4 -->
+
+**Wan dei, shi did go hom.**
+
+<!-- VIDEO 02-hom.mp4 -->
+
+**Da tshaildes bi pleiing.**
+
+<!-- VIDEO 03-tshaildes.mp4 -->
+
+**Mi did no kan faind mi su kies.**
+
+<!-- VIDEO 04-kies.mp4 -->
+
+**Ke yu wil kam to da park?**
+
+<!-- VIDEO 05-park.mp4 -->
+
+**Hi bi veri unhapi.**
+
+<!-- VIDEO 06-unhapi.mp4 -->
+
+**Mi su dzob bi in da siti.**
+
+<!-- VIDEO 07-dzob.mp4 -->
+
+**Tu-ten-wan kates did ite da fish.**
+
+<!-- VIDEO 08-kates.mp4 -->
+
 ### A longer example
 
 The opening of H. G. Wells's *The War of the Worlds* (1898, public domain). The spec (§10.4) has the full excerpt and notes on each rule it uses.
