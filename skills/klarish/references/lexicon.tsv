@@ -4,6 +4,7 @@ a/an	a	article	article; un- is only the prefix
 about	abaut	preposition	
 above	abav	preposition	
 other	ada	determiner	
+affair	afer	noun
 afraid	afreid	adjective	
 after	afta	preposition	
 again	agen	adverb	
@@ -24,6 +25,7 @@ up	ap	preposition
 upon	apon	preposition	
 around	araund	preposition	
 arm	arm	noun	
+assurance	ashurans	noun
 ask	ask	verb	
 at	at	preposition	
 hour	aua	noun	
@@ -45,8 +47,10 @@ big	big	adjective
 behind	bihaind	preposition	
 because	bikoz	conjunction	
 build	bild	verb	
+believe	biliv	verb
 below	bilo	preposition	
 beside	bisaid	preposition	
+beast	bist	noun
 between	bitwin	preposition	
 busy	bizi	adjective	
 blood	blad	noun	
@@ -82,6 +86,7 @@ past tense marker	did	particle
 different	diferent	adjective	
 dinner	dina	noun	
 this/these	dis	determiner	
+disillusionment	disiluzenment	noun
 though	do	conjunction	
 dog	dog	noun	
 doctor	dokta	noun	
@@ -90,6 +95,7 @@ daughter	dota	noun
 drive	draiv	verb	
 drink	drink	verb	
 draw	dro	verb	
+drop	drop	noun
 do/does	du	verb	
 during	during	preposition	
 judge	dzadz	noun	
@@ -100,12 +106,14 @@ joy	dzoi	noun
 egg	eg	noun	
 age	eidz	noun	
 eight	eit	number	
+empire	empaia	noun
 empty	empti	adjective	
 enough	enaf	adverb	
 end	end	noun	
 any	eni	determiner	
 anything	eniting	noun	
 anyone	eniwan	noun	
+envious	envius	adjective
 air	ere	noun	tie-break: -er is a suffix
 early	erli	adjective	
 earth	ert	noun	
@@ -142,16 +150,19 @@ forget	forget	verb
 forgive	forgiv	verb	
 friend	frend	noun	
 free	fri	adjective	
+fro	fro	adverb	only in 'to and fro'
 from	from	preposition	
 fruit	frut	noun	
 food	fud	noun	
 full	ful	adjective	same meaning as -ful
 foot	fut	noun	
+gulf	galf	noun
 garden	garden	noun	
 game	geim	noun	
 girl	gerl	noun	
 get	get	verb	
 give	giv	verb	
+globe	glob	noun
 go	go	verb	
 grass	gras	noun	
 ground	graund	noun	
@@ -200,6 +211,9 @@ imagine	imadzin	verb
 important	important	adjective	
 in	in	preposition	
 enjoy	indzoi	verb	
+infinite	infinit	adjective
+intellect	intelekt	noun
+intelligence	intelidzens	noun
 interesting	interesting	adjective	
 into	intu	preposition	
 ear	ir	noun	
@@ -222,17 +236,22 @@ count	kaunt	verb
 question marker	ke	particle	
 key	ki	noun	
 kill	kil	verb	
+keen	kin	adjective
 king	king	noun	
 keep	kip	verb	
 cloud	klaud	noun	
 clean	klin	verb	
 clear	klir	adjective	
 clock	klok	noun	
+close (near)	klos	adjective	kloz is the verb 'close'
 close	kloz	verb	
 coffee	kofi	noun	
 call	kol	verb	
 cold	kold	adjective	
+complacency	kompleisensi	noun
+concern	konsern	noun
 create	krieit	verb	
+creature	kritsha	noun
 cook	kuk	verb	
 cool	kul	adjective	
 quite	kwait	adverb	
@@ -266,11 +285,15 @@ long	long	adjective
 look	luk	verb	
 lose	luz	verb	
 mother	mada	noun	
+microscope	maikroskop	noun
+mind	maind	noun
+multiply	maltiplai	verb
 man	man	noun	
 money	mani	noun	
 month	mant	noun	
 market	market	noun	
 must	mas	modal	
+matter	mata	noun
 much	matsh	determiner	
 mountain	mauntin	noun	
 mouse	maus	noun	
@@ -291,6 +314,7 @@ meet	mit	verb
 meat	mite	noun	tie-break: mit is 'meet'
 more	mor	adverb	
 morning	morning	noun	
+mortal	mortal	adjective
 most	mos	adverb	
 moon	mun	noun	
 move	muv	verb	
@@ -300,6 +324,7 @@ nine	nain	number
 nice	nais	adjective	
 night	nait	noun	
 number	namba	noun	
+narrow	naro	adjective
 nothing	nating	noun	
 now	nau	adverb	
 name	neim	noun	
@@ -324,6 +349,7 @@ ox	oks	noun
 all	ol	determiner	
 old	old	adjective	
 although	oldo	conjunction	
+almost	olmost	adverb
 already	olredi	adverb	
 also	olso	adverb	
 always	olweis	adverb	
@@ -345,12 +371,13 @@ pain	pein	noun
 paper	peipa	noun	
 pen	pen	noun	
 parent	perent	noun	
+perish	perish	verb
 person	person	noun	plural persones also means 'people'
 pick	pik	verb	
 picture	piktsha	noun	
 piece	pis	noun	
 peace	pise	noun	tie-break: pis is 'piece'
-plan	plan	verb	
+plan (noun & verb)	plan	verb	
 play	plei	verb	
 plane	plein	noun	
 place	pleis	noun	
@@ -375,6 +402,7 @@ ready	redi	adjective
 rain	rein	verb	
 remember	rememba	verb	
 read	rid	verb	
+regard	rigard	verb
 real	ril	adjective	
 ring	ring	verb	
 rich	ritsh	adjective	
@@ -399,6 +427,8 @@ save	seiv	verb
 sell	sel	verb	
 self (reflexive)	self	pronoun	
 send	send	verb	
+century	sentshuri	noun
+serene	serin	adjective
 certain	serten	adjective	
 serve	serv	verb	
 set	set	verb	
@@ -421,6 +451,7 @@ see	si	verb
 sick	sik	adjective	
 six	siks	number	
 seem	sim	verb	
+sympathetic	simpatetik	adjective
 sing	sing	verb	
 sink	sink	verb	
 since	sins	conjunction	
@@ -429,6 +460,7 @@ sit	sit	verb
 city	siti	noun	
 sky	skai	noun	
 skin	skin	noun	
+scrutinize	skrutinaiz	verb
 school	skul	noun	
 slide	slaid	verb	
 sleep	slip	verb	
@@ -440,6 +472,7 @@ so	so	conjunction
 soft	soft	adjective	
 salt	solt	noun	
 sorry	sori	particle	
+space	speis	noun
 spend	spend	verb	
 speak	spik	verb	
 study	stadi	verb	
@@ -464,6 +497,7 @@ soon	sun	adverb
 support	suport	verb	
 swim	swim	verb	
 swing	swing	verb	
+swarm	sworm	verb
 time	taim	noun	
 type	taip	noun	
 tired	taird	adjective	
@@ -493,6 +527,7 @@ tall	tol	adjective
 tomorrow	tomoro	adverb	
 toward	toword	preposition	
 try	trai	verb	
+transient	tranzient	adjective
 travel	travel	verb	
 train	trein	noun	
 three	tri	number	
@@ -512,7 +547,9 @@ too (excessive)	tue	adverb	tie-break: tu is 'two'
 tooth	tut	noun	
 unless	unles	conjunction	
 until	until	preposition	
+vast	vast	adjective
 very	veri	adverb	
+various	verius	adjective
 vision	vizen	noun	
 visit	vizit	verb	
 why	wai	question	

@@ -100,6 +100,17 @@ Consonant clusters are allowed (**str**ong, **dr**ink, pa**rk**, si**ks**, **kl*
 | *ph* | **f** | fon |
 | *wh* | **w** | wat |
 
+### 2.6 IPA transcription
+
+Because spelling is phonemic, any Klarish text converts to IPA mechanically, which makes it usable with text-to-speech engines that accept IPA:
+
+1. Map each letter with the tables in §2.1–2.2. **sh** = ʃ, **r** = ɾ, **g** = ɡ, **y** = j.
+2. Every vowel starts a new syllable nucleus. Between two vowels, a single consonant begins the next syllable. In a cluster, the last consonant begins the next syllable, except that a stop or *f* + *l/r*, *kw, tw, dw, sw, tsh, dz, ts* stay together.
+3. Mark primary stress (ˈ) on the first syllable of the root (§5). Later roots in a compound number get secondary stress (ˌ). One-syllable words get no mark.
+
+> Da tshaildes bi pleiing in da garden. → da ˈtʃa.il.des bi ˈple.i.inɡ in da ˈɡaɾ.den.
+> unhapines → unˈha.pi.nes · tu-ten-wan-im → ˈtuˌtenˌwan.im
+
 ---
 
 ## 3. Respelling English Words
@@ -210,7 +221,7 @@ Numbers and quantity words do not remove the plural: *tri kates*, *meni kates*.
 | **matsh** | much |
 | **no** | no (as in "no money") |
 
-Determiners never change form. A plural noun gets its plural from the noun itself: *dis kat* (this cat), *dis kates* (these cats).
+Determiners never change form. A plural noun gets its plural from the noun itself: *dis kat* (this cat), *dis kates* (these cats). A determiner can also stand alone as a pronoun: *Mi wont dat.* (I want that.) · *dat ov da bistes* (those of the beasts).
 
 ### 6.4 Pronouns
 
@@ -316,7 +327,7 @@ A command is the bare verb, with no subject: *Kam hir!* (Come here!) *No go!* (D
 
 #### Passive
 
-**bi** + -ed form, with **bai** for the doer: *Da buk did bi raiteed bai shi.* (The book was written by her.)
+**bi** + -ed form, with **bai** for the doer: *Da buk did bi raiteed bai shi.* (The book was written by her.) The passive **bi** fills the main-verb slot, so the other slots combine with it normally: *did bi biing wotshed* (was being watched), *hav bied wotshed* (has been watched).
 
 ### 6.6 Clauses
 
@@ -336,6 +347,8 @@ Adjectives come **before** the noun and never change form.
 
 - gud → mor gud → mos gud (good → better → best)
 - bad → mor bad → mos bad (bad → worse → worst)
+
+Equality uses **az** … **az**: *az big az a haus* (as big as a house), *az naroli az* (as narrowly as).
 
 ### 6.8 Adverbs
 
@@ -473,6 +486,33 @@ Every affix keeps one form and one meaning. Affixes join the root directly, with
 > **A:** Yes! I need to buy some fruit.
 > **B:** Good! I'll meet you at two o'clock.
 > **A:** See you then!
+
+### 10.4 Extended example: *The War of the Worlds*
+
+The opening of H. G. Wells's *The War of the Worlds* (1898, public domain) shows how Klarish handles long sentences and difficult vocabulary. The excerpt keeps sentences 1, 2, 7 and 8 of the first paragraph.
+
+> Nobodi wud hav bilived, in da last yires ov da ten-nain-im sentshuri, dat dis werld did bi biing wotshed kinli and klosli bai intelidzenses mor greit dan man su and yet az mortal az hi su; dat wail manes did bi bizi wid dem su verius konsernes, dem did bi skrutinaized and stadied, meibi olmost az naroli az a man wid a maikroskop mei skrutinaiz da tranzient kritshaes dat sworm and maltiplai in a drop ov wota. Wid infinit kompleisensi, manes did go to and fro ova dis glob abaut dem su litel aferes, serin in dem su ashurans ov dem su empaia ova mata. […] Yet akros da galf ov speis, maindes dat bi to wi su maindes az wi su bi to dat ov da bistes dat perish, intelektes vast and kul and unsimpatetik, did rigard dis ert wid envius aies, and sloli and shurli did dro dem su planes agenst wi. And erli in da tu-ten-im sentshuri, da greit disiluzenment did kam.
+
+**Original:**
+
+> No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own; that as men busied themselves about their various concerns they were scrutinised and studied, perhaps almost as narrowly as a man with a microscope might scrutinise the transient creatures that swarm and multiply in a drop of water. With infinite complacency men went to and fro over this globe about their little affairs, serene in their assurance of their empire over matter. […] Yet across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us. And early in the twentieth century came the great disillusionment.
+
+**Notes**
+
+| Klarish | Rule shown |
+|---------|------------|
+| wud hav bilived | modal + perfect in slot order (§6.5) |
+| did bi biing wotshed | past + continuous + passive (§6.5) |
+| ten-nain-im, tu-ten-im | ordinals of compound numbers (§8) |
+| man su, wi su | possessive standing alone: "man's", "ours" (§6.4) |
+| az mortal az, az naroli az | equality with az … az (§6.7) |
+| did bi bizi wid | "busied themselves" restated with regular words: Klarish translates meaning, not English idiom |
+| dat ov da bistes | determiner standing alone (§6.3) |
+| da greit disiluzenment did kam | English "came the great…" put back into subject–verb order (§6.1) |
+| kritsha, empaia, mata | final unstressed /ər/ → -a; *-ture* → -tsha (§3) |
+| skrutinaiz, maikroskop, kompleisensi | respelled by sound with schwa = English letter (§3) |
+| tranzient, disiluzenment | /ʒ/ and voiced *s* → z (§2.5) |
+| klos vs kloz | *close* "near" and *close* "shut" are different sounds, so they are different words |
 
 ---
 

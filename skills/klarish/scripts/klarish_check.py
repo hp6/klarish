@@ -5,6 +5,8 @@ Usage:
   klarish_check.py check [--strict] [TEXT | -f FILE]   lint Klarish text (stdin if no TEXT)
   klarish_check.py lookup WORD [WORD ...]              look a word up (English or Klarish)
   klarish_check.py audit                               lint the lexicon itself
+  klarish_check.py ipa [--kokoro | --ssml] [--no-dots] [--stress-on-vowel] [TEXT | -f FILE]
+                                                       Klarish → IPA for text-to-speech
 
 Exit status: 0 = clean, 1 = problems found (with --strict, unknown words count).
 """
@@ -231,6 +233,138 @@ def cmd_audit(args):
     return 1 if problems else 0
 
 
+# ── Klarish → IPA ────────────────────────────────────────────────
+# Spelling is phonemic (spec §2), so conversion is mechanical:
+# letter → phoneme, every vowel is its own syllable (§2.1),
+# stress on the first syllable of the root (§5).
+
+PHONEME = {"a": "a", "e": "e", "i": "i", "o": "o", "u": "u",
+           "b": "b", "d": "d", "f": "f", "g": "ɡ", "h": "h", "k": "k",
+           "l": "l", "m": "m", "n": "n", "p": "p", "r": "ɾ", "s": "s",
+           "sh": "ʃ", "t": "t", "v": "v", "w": "w", "y": "j", "z": "z"}
+IPA_VOWELS = set("aeiou")
+# Two-consonant onsets kept together when syllabifying (C1 C2 → .C1C2).
+ONSETS = {a + b for a in "pbtdkɡf" for b in "lɾ"} | {"kw", "tw", "dw", "sw", "tʃ", "dz", "ts"}
+
+
+def phonemes(word):
+    out, i = [], 0
+    while i < len(word):
+        if word.startswith("sh", i):
+            out.append("ʃ"); i += 2
+        else:
+            out.append(PHONEME[word[i]]); i += 1
+    return out
+
+
+def syllabify(phs):
+    """Split a phoneme list into syllables: one vowel per syllable."""
+    nuclei = [i for i, p in enumerate(phs) if p in IPA_VOWELS]
+    if not nuclei:
+        return ["".join(phs)]
+    cuts = []
+    for a, b in zip(nuclei, nuclei[1:]):
+        cons = b - a - 1
+        if cons == 0:
+            cuts.append(b)
+        elif cons >= 2 and phs[b - 2] + phs[b - 1] in ONSETS:
+            cuts.append(b - 2)
+        else:
+            cuts.append(b - 1)
+    sylls, start = [], 0
+    for c in cuts + [len(phs)]:
+        sylls.append("".join(phs[start:c])); start = c
+    return sylls
+
+
+def word_to_ipa(word, an, syllable_dots=True):
+    """IPA for one Klarish word (lowercase, legal letters, may contain hyphens)."""
+    parts = [p for p in word.split("-") if p]
+    pieces = []
+    for n, part in enumerate(parts):
+        prefix, root = "", part
+        # Stress skips a prefix only when the word really is prefix + known root.
+        try:
+            morphs = an.analyze(part)
+        except ValueError:
+            morphs = None
+        if morphs and morphs[0].endswith("-"):
+            prefix = morphs[0][:-1]
+            root = part[len(prefix):]
+        elif part in PREFIXES and n < len(parts) - 1:
+            prefix, root = part, ""  # "mis-hap": bare prefix before a hyphen
+        is_suffix = n > 0 and part in SUFFIXES
+        pre = syllabify(phonemes(prefix)) if prefix else []
+        body = syllabify(phonemes(root)) if root else []
+        if body and not is_suffix:
+            # first root gets primary stress, later roots (compound numbers) secondary
+            body[0] = ("ˌ" if any(x[0] in "ˈˌ" for x in pieces) else "ˈ") + body[0]
+        pieces.extend(pre + body)
+    if len(pieces) == 1:
+        pieces[0] = pieces[0].lstrip("ˈˌ")  # no stress mark on one-syllable words
+    return ("." if syllable_dots else "").join(pieces).replace(".ˈ", "ˈ").replace(".ˌ", "ˌ")
+
+
+def stress_on_vowel(ipa):
+    """Move each stress mark from the syllable onset to just before its vowel.
+    Kokoro (misaki phoneme style) expects this; with the mark before the onset
+    it inserts a stray vowel ("ˈhelo" is heard as "a-hello")."""
+    return re.sub(r"([ˈˌ])([^aeiouˈˌ .]+)", r"\2\1", ipa)
+
+
+def text_to_ipa(text, syllable_dots=True, vowel_stress=False):
+    an = Analyzer(load_lexicon())
+    errors = []
+
+    def conv(m):
+        tok = m.group()
+        word = tok.lower()
+        probs = spelling_problems(word.replace("'", ""))
+        if probs or "'" in word:
+            errors.append((tok, probs[0] if probs else "apostrophe"))
+            return tok
+        ipa = word_to_ipa(word, an, syllable_dots)
+        return stress_on_vowel(ipa) if vowel_stress else ipa
+
+    out = re.sub(r"[A-Za-z'-]+", conv, text)
+    return out, errors
+
+
+def cmd_ipa(args):
+    if args.file:
+        text = open(args.file, encoding="utf-8").read()
+    elif args.text:
+        text = " ".join(args.text)
+    else:
+        text = sys.stdin.read()
+    if args.kokoro:
+        args.no_dots = args.stress_on_vowel = True
+    if args.ssml:
+        an = Analyzer(load_lexicon())
+        from xml.sax.saxutils import escape, quoteattr
+        errors, chunks = [], []
+        for m in re.finditer(r"[A-Za-z'-]+|[^A-Za-z'-]+", text):
+            tok = m.group()
+            if re.match(r"[A-Za-z'-]", tok):
+                probs = spelling_problems(tok.lower())
+                if probs:
+                    errors.append((tok, probs[0])); chunks.append(escape(tok)); continue
+                ph = word_to_ipa(tok.lower(), an, syllable_dots=not args.no_dots)
+                if args.stress_on_vowel:
+                    ph = stress_on_vowel(ph)
+                chunks.append(f'<phoneme alphabet="ipa" ph={quoteattr(ph)}>{escape(tok)}</phoneme>')
+            else:
+                chunks.append(escape(tok))
+        out = "<speak>" + "".join(chunks).strip() + "</speak>"
+    else:
+        out, errors = text_to_ipa(text, syllable_dots=not args.no_dots,
+                                  vowel_stress=args.stress_on_vowel)
+    for tok, msg in errors:
+        print(f"ERROR   {tok}: {msg}", file=sys.stderr)
+    print(out.strip())
+    return 1 if errors else 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Check Klarish text and lexicon.")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -244,6 +378,14 @@ def main(argv=None):
     l.set_defaults(fn=cmd_lookup)
     a = sub.add_parser("audit", help="lint the lexicon")
     a.set_defaults(fn=cmd_audit)
+    i = sub.add_parser("ipa", help="convert Klarish text to IPA (for TTS engines)")
+    i.add_argument("text", nargs="*")
+    i.add_argument("-f", "--file")
+    i.add_argument("--ssml", action="store_true", help="wrap each word in an SSML <phoneme> tag")
+    i.add_argument("--no-dots", action="store_true", help="omit syllable dots")
+    i.add_argument("--stress-on-vowel", action="store_true", help="put stress marks before the vowel, not the syllable")
+    i.add_argument("--kokoro", action="store_true", help="format for Kokoro TTS: --no-dots --stress-on-vowel")
+    i.set_defaults(fn=cmd_ipa)
     args = ap.parse_args(argv)
     return args.fn(args)
 

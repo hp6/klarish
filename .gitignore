@@ -1,0 +1,4 @@
+__pycache__/
+# Voice-comparison test audio; only the reference recordings are kept
+samples/*
+!samples/am_michael/

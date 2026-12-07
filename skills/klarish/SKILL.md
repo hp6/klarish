@@ -38,6 +38,10 @@ Look up each word with `lookup`, which also breaks derived words into their part
 
 Run `check` on the text, then review the grammar by hand against the checklist above, since the script checks spelling and vocabulary only, not word order. For each mistake, cite the spec section that explains it.
 
+## Pronunciation and text-to-speech
+
+`python3 scripts/klarish_check.py ipa "<Klarish>"` prints IPA, following the rules in spec §2.6. Add `--ssml` to wrap each word in `<phoneme alphabet="ipa">` for SSML engines such as Azure, Amazon Polly or Google Cloud TTS. Add `--no-dots` to drop syllable dots for engines that reject them. For Kokoro TTS, use `--kokoro`: it drops the dots and moves stress marks before the vowel. Without that, Kokoro inserts stray vowels. Without Python, transcribe by hand with spec §2.6.
+
 ## Teaching and explaining
 
 Answer from the spec and quote its examples. If the spec doesn't cover something, say so plainly instead of inventing a rule.

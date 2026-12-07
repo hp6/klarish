@@ -9,6 +9,29 @@
 > Da tshaildes bi pleiing in da garden. — *The children are playing in the garden.*
 > Mi no kan faind mi su kies. — *I can't find my keys.*
 
+### Examples
+
+Each sentence has a recording made with Kokoro TTS (voice `am_michael`) from the IPA that the checker generates.
+
+| Klarish | English | What it shows | Listen |
+|---------|---------|---------------|--------|
+| Mi hav a kat. | I have a cat. | Basic word order, article **a** | [▶](samples/am_michael/01-kat.wav) |
+| Wan dei, shi did go hom. | One day, she went home. | Past tense with **did**; *ei* = two syllables | [▶](samples/am_michael/02-hom.wav) |
+| Da tshaildes bi pleiing. | The children are playing. | Regular plural **-es**; **bi** + -ing; *ch* → **tsh** | [▶](samples/am_michael/03-tshaildes.wav) |
+| Mi did no kan faind mi su kies. | I couldn't find my keys. | Verb group order: tense, **no**, modal; possessive **su** | [▶](samples/am_michael/04-kies.wav) |
+| Ke yu wil kam to da park? | Will you come to the park? | Yes/no question with **ke**; tapped **r** | [▶](samples/am_michael/05-park.wav) |
+| Hi bi veri unhapi. | He is very unhappy. | Prefix **un-**; stress stays on the root | [▶](samples/am_michael/06-unhapi.wav) |
+| Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | [▶](samples/am_michael/07-dzob.wav) |
+| Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | [▶](samples/am_michael/08-kates.wav) |
+
+### A longer example
+
+The opening of H. G. Wells's *The War of the Worlds* (1898, public domain). The spec (§10.4) has the full excerpt and notes on each rule it uses.
+
+> Nobodi wud hav bilived, in da last yires ov da ten-nain-im sentshuri, dat dis werld did bi biing wotshed kinli and klosli bai intelidzenses mor greit dan man su and yet az mortal az hi su […] Yet akros da galf ov speis, maindes dat bi to wi su maindes az wi su bi to dat ov da bistes dat perish, intelektes vast and kul and unsimpatetik, did rigard dis ert wid envius aies, and sloli and shurli did dro dem su planes agenst wi. And erli in da tu-ten-im sentshuri, da greit disiluzenment did kam.
+
+> *No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own […] Yet across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this earth with envious eyes, and slowly and surely drew their plans against us. And early in the twentieth century came the great disillusionment.*
+
 This repository is an **Agent Skill**. AI agents (OpenClaw, Claude, Codex and other tools that support the open [Agent Skills](https://agentskills.io) format) can use it to translate to and from Klarish, write in it, check it, and teach it.
 
 ## What's inside
@@ -51,6 +74,24 @@ python3 skills/klarish/scripts/klarish_check.py check "Mi did ite da frut."
 
 ```bash
 python3 skills/klarish/scripts/klarish_check.py audit
+```
+
+```bash
+python3 skills/klarish/scripts/klarish_check.py ipa "Mi bi gud."
+```
+
+`ipa` converts Klarish to IPA (`mi bi ɡud.`). Add `--ssml` to get `<phoneme>` tags that text-to-speech engines accepting IPA (Azure, Amazon Polly, Google Cloud TTS, or Kokoro's phoneme input) can speak.
+
+**Listening with Kokoro** (free, local, Apache-2.0). Tested with `kokoro-onnx` 0.6.1 and the v1.0 model files. The project's reference voice is `am_michael`:
+
+```python
+import subprocess, soundfile as sf
+from kokoro_onnx import Kokoro
+
+ipa = subprocess.run(["python3", "skills/klarish/scripts/klarish_check.py", "ipa", "--kokoro", "Mi bi gud, tank yu."],
+                     capture_output=True, text=True).stdout
+audio, sr = Kokoro("kokoro-v1.0.onnx", "voices-v1.0.bin").create(ipa, voice="am_michael", is_phonemes=True)
+sf.write("klarish.wav", audio, sr)
 ```
 
 `audit` checks the lexicon for homophones and illegal letters. Run it after every lexicon edit.
