@@ -70,7 +70,7 @@ The opening of H. G. Wells's *The War of the Worlds* (1898, public domain). The 
 
 ## Language choices
 
-Klarish tries to be learnable in an afternoon by anyone who knows some English. Each choice below serves that goal. The [spec](skills/klarish/references/spec.md) has the full rules.
+The goal is a language that is much easier to learn, with as few exceptions and confusing grammar rules as possible. Each choice below serves that goal. The [spec](skills/klarish/references/spec.md) has the full rules.
 
 - **English vocabulary, respelled by sound.** Words stay recognizable (*wota*, *haus*, *frend*), and a fixed respelling rule turns any English word into Klarish, so the vocabulary has no limit.
 - **Plain Latin letters, no accents.** Everything can be typed on any keyboard. *c, j, q, x* are dropped as redundant, and **sh** is the one digraph.
