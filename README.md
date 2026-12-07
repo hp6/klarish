@@ -17,80 +17,48 @@ Each sentence has a recording made with Kokoro TTS (voice `am_michael`) from the
 
 | Klarish | English | What it shows | Listen |
 |---------|---------|---------------|--------|
-| Mi hav a kat. | I have a cat. | Basic word order, article **a** | [▶](samples/am_michael/01-kat.wav) |
-| Wan dei, shi did go hom. | One day, she went home. | Past tense with **did**; *ei* = two syllables | [▶](samples/am_michael/02-hom.wav) |
-| Da tshaildes bi pleiing. | The children are playing. | Regular plural **-es**; **bi** + -ing; *ch* → **tsh** | [▶](samples/am_michael/03-tshaildes.wav) |
-| Mi did no kan faind mi su kies. | I couldn't find my keys. | Verb group order: tense, **no**, modal; possessive **su** | [▶](samples/am_michael/04-kies.wav) |
-| Ke yu wil kam to da park? | Will you come to the park? | Yes/no question with **ke**; tapped **r** | [▶](samples/am_michael/05-park.wav) |
-| Hi bi veri unhapi. | He is very unhappy. | Prefix **un-**; stress stays on the root | [▶](samples/am_michael/06-unhapi.wav) |
-| Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | [▶](samples/am_michael/07-dzob.wav) |
-| Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | [▶](samples/am_michael/08-kates.wav) |
+| Mi hav a kat. | I have a cat. | Basic word order, article **a** | [▶](#mi-hav-a-kat) |
+| Wan dei, shi did go hom. | One day, she went home. | Past tense with **did**; *ei* = two syllables | [▶](#wan-dei-shi-did-go-hom) |
+| Da tshaildes bi pleiing. | The children are playing. | Regular plural **-es**; **bi** + -ing; *ch* → **tsh** | [▶](#da-tshaildes-bi-pleiing) |
+| Mi did no kan faind mi su kies. | I couldn't find my keys. | Verb group order: tense, **no**, modal; possessive **su** | [▶](#mi-did-no-kan-faind-mi-su-kies) |
+| Ke yu wil kam to da park? | Will you come to the park? | Yes/no question with **ke**; tapped **r** | [▶](#ke-yu-wil-kam-to-da-park) |
+| Hi bi veri unhapi. | He is very unhappy. | Prefix **un-**; stress stays on the root | [▶](#hi-bi-veri-unhapi) |
+| Mi su dzob bi in da siti. | My job is in the city. | *j* → **dz**; *c* → **s** | [▶](#mi-su-dzob-bi-in-da-siti) |
+| Tu-ten-wan kates did ite da fish. | Twenty-one cats ate the fish. | Compound numbers; **ite** (eat) vs. **it** (it) | [▶](#tu-ten-wan-kates-did-ite-da-fish) |
 
 #### Listen
 
-**Mi hav a kat.**
-
-<!-- VIDEO 01-kat.mp4 -->
-
+##### Mi hav a kat.
 
 https://github.com/user-attachments/assets/29ae61b9-b4d9-4a50-94b7-cb2414efe045
 
-
-**Wan dei, shi did go hom.**
-
-<!-- VIDEO 02-hom.mp4 -->
-
+##### Wan dei, shi did go hom.
 
 https://github.com/user-attachments/assets/c45e3c28-11fb-4aef-9a23-4a7003cf6143
 
-
-**Da tshaildes bi pleiing.**
-
-<!-- VIDEO 03-tshaildes.mp4 -->
-
+##### Da tshaildes bi pleiing.
 
 https://github.com/user-attachments/assets/5e3cf479-8e1c-42ea-8378-2a8d114a2e43
 
-
-**Mi did no kan faind mi su kies.**
-
-<!-- VIDEO 04-kies.mp4 -->
-
+##### Mi did no kan faind mi su kies.
 
 https://github.com/user-attachments/assets/4f6e0eb0-cdfd-4c93-acdc-d6c63324ee71
 
-
-**Ke yu wil kam to da park?**
-
-<!-- VIDEO 05-park.mp4 -->
-
+##### Ke yu wil kam to da park?
 
 https://github.com/user-attachments/assets/43c3664a-6f11-4c24-a869-7baf2fb79d06
 
-
-**Hi bi veri unhapi.**
-
-<!-- VIDEO 06-unhapi.mp4 -->
-
+##### Hi bi veri unhapi.
 
 https://github.com/user-attachments/assets/f7f9909a-c051-4976-90b1-2393b5d2c405
 
-
-**Mi su dzob bi in da siti.**
-
-<!-- VIDEO 07-dzob.mp4 -->
-
+##### Mi su dzob bi in da siti.
 
 https://github.com/user-attachments/assets/168c228d-983d-4410-b0a7-eff145e12430
 
-
-**Tu-ten-wan kates did ite da fish.**
-
-<!-- VIDEO 08-kates.mp4 -->
-
+##### Tu-ten-wan kates did ite da fish.
 
 https://github.com/user-attachments/assets/29ac80a1-7e0b-45d2-98c4-1c0d35fac534
-
 
 ### A longer example
 
