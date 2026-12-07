@@ -1,10 +1,12 @@
 # Klarish — A Clear Language
 
-**Klarish** is a constructed language built from English. It keeps English vocabulary but removes every irregularity:
+**Klarish** is a constructed language built from English. It keeps English vocabulary but removes every\* irregularity:
 - one letter per sound (only exception: **sh** = /ʃ/)
 - no irregular verbs or plurals
 - no homophones
 - stress always on the first syllable of the root
+
+\*almost
 
 > Da tshaildes bi pleiing in da garden. — *The children are playing in the garden.*
 > Mi no kan faind mi su kies. — *I can't find my keys.*
